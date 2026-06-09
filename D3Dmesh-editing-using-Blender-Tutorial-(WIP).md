@@ -115,8 +115,54 @@ After this is renamed, let's pose the head to see if it works.
 
 <img width="1173" height="732" alt="021" src="https://github.com/user-attachments/assets/2d5b5184-1827-4f83-990d-65ccc0fdfb7c" />
 
-It worked! Now… i want you to try rename every Richter’s original bones name to telltale bones name...
+It worked! Now… i want you to try rename every Richter’s original bones name to telltale bones name.
+
+NOTE: when renamed one of his bones, “Head” to “head”, but it’s written as “head.001” instead. Why is that happening? That's because the original telltale bone name “head” has already appeared in their vertex groups. So we need to remove the original telltale bone.
+
+<img width="477" height="211" alt="022" src="https://github.com/user-attachments/assets/9ffac671-0855-4daa-a33b-00c88441a3f2" />
+<img width="450" height="194" alt="023" src="https://github.com/user-attachments/assets/7fa59744-4498-4452-99ca-1adb22d6a969" />
+
+Once it's removed, you can rename from “head.001” to “head” again. So it will work. (Please always check your character model’s vertex groups, and make sure that isn’t “.001”, otherwise the tool would confuse where to find the original telltale bones.)
+
+<img width="820" height="816" alt="024" src="https://github.com/user-attachments/assets/2ac912de-0073-41e9-958c-854c02e14170" />
+
+Now, I've renamed every one of their bones. He is now ready to be exported as d3dmesh!
+Select the Luke's armature and Richter’s model parts and export it as a gltf file.
+
+<img width="1920" height="1029" alt="025" src="https://github.com/user-attachments/assets/c11d66de-6b55-4bd6-8855-4277bc5633e1" />
+
+Before exporting the model, please tick this “Selected Objects” because you are supposed to select only the armature and model parts you want to export as.
+
+<img width="829" height="685" alt="026" src="https://github.com/user-attachments/assets/1168e965-e3c9-45ad-be30-11ad0ad0d4da" />
+
+Your model has been exported as gltf, Let’s head back to the D3Dmesh editor.
 ***
 # **Testing In-Game**
+
+Go open the folder where did you extracted the ttarches before (i have extracted Walking Dead Season Two txmesh & data), find the Luke again. First Click the luke’s model, and then Click the “Reimport selected”.
+
+<img width="1162" height="748" alt="027" src="https://github.com/user-attachments/assets/ae66eff2-be32-4ffb-8bed-a5cc8f6858d5" />
+
+Import the gltf where you exported before.
+
+<img width="943" height="534" alt="028" src="https://github.com/user-attachments/assets/80dfe4c0-6bec-484c-b310-017f7c9aa24a" />
+
+Create the folder where you want to save it as edited d3dmesh, I’m going to name it “Richter Replaces Luke” and click the “Select Folder”. 
+
+<img width="942" height="534" alt="029" src="https://github.com/user-attachments/assets/50a58dc8-d7ac-40d0-973a-e36fdd18ac71" />
+
+Now the new d3dmesh has created the same name as Telltale's model (sk54_luke_body). It also automatically created your textures as D3Dtxs! 
+
+<img width="693" height="554" alt="030" src="https://github.com/user-attachments/assets/889affa8-fcf8-4d4d-9693-6b4464a7f56f" />
+
+Now, copy these files into your telltale games’s archives folder (Archieves or Pack)
+
+<img width="674" height="309" alt="031" src="https://github.com/user-attachments/assets/3eb0838f-3a73-42bd-8314-374c9918cc8b" />
+
+And…. Here's the result!
+
+<img width="1348" height="756" alt="Screenshot 2026-06-07 174312" src="https://github.com/user-attachments/assets/0d1201fe-87e3-4faf-ad08-510975ddaec6" />
+<img width="1346" height="753" alt="Screenshot 2026-06-07 174352" src="https://github.com/user-attachments/assets/0823414e-98ac-44aa-bed1-d5bf4767fbea" />
+
 ***
 # **Issues & Error Solutions**
