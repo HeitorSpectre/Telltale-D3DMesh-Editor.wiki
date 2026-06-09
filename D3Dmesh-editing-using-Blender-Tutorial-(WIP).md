@@ -166,3 +166,19 @@ And…. Here's the result!
 
 ***
 # **Issues & Error Solutions**
+
+If you having issues or error with D3Dmesh editor, Don't worry! I'm here to help you what's the problem with it?
+
+## ISSUE 1: Cannot reslove GLB joints(S) to telltale bones hashes
+
+If you tried reimport your edited model gtlf and got error message like this, It's look like you haven't painted weights some missing parts on model
+
+<img width="429" height="244" alt="ERROR1" src="https://github.com/user-attachments/assets/160a11a5-6b6a-4779-b2f3-c611be63dae2" />
+
+So How to find the problem in model? To do this solution, Go back your blender file and move your armature to further (do Pervis or spine1)
+if you spot some parts aren't painted, fix it!
+
+For example: Uh oh! It look like my model apron part haven't have painted weights! (This is how i got my first issue). Let's paint this model to your chosen bones.
+<img width="833" height="584" alt="ERROR2" src="https://github.com/user-attachments/assets/3caa3051-bba8-4900-bd16-734b79164099" />
+
+Hope this should solve your issue!
