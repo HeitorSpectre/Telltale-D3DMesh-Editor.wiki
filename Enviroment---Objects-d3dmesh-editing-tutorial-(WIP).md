@@ -38,6 +38,6 @@ Set this Export setting before exporting the map.
 
 <img width="903" height="409" alt="m007" src="https://github.com/user-attachments/assets/9605a9fc-3c77-4b22-a60d-7821caba43bf" />
 
-Your map chosen have successfully be converted into object model. Let's open D3Dmesh editor for the minutes.
+Your map chosen have successfully be converted into object model. Let's open D3Dmesh editor.
 
 ***
