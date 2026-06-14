@@ -40,19 +40,19 @@ I’m going to open these two ttarch files: WalkingDead_pc_WalkingDead201_data a
 
 After it extracts the models inside the editor tool, every model from the game will be displayed. There are so many models that you can see what they look like! Now I want to find Luke's model. Go to the Search Files bar on the left side and search for "luke".
 
-<img width="1108" height="716" alt="004" src="https://github.com/user-attachments/assets/6cf53db0-6119-4fcd-9c28-096e115f65f3" />
+<img width="1156" height="747" alt="004" src="https://github.com/user-attachments/assets/d5d306d2-1df8-48fa-a4fe-28a332bc7696" />
 
 And... there it is! You may notice that Luke's models are separated and that there are different versions of them. It's because the models change during events in the game. So, I want to export it as a GLTF file. Select "Extract Selected..." from the top bar.
 
-<img width="1073" height="697" alt="005" src="https://github.com/user-attachments/assets/cfdc6ce5-2d2c-4417-956d-028eabfa2dad" />
+<img width="1161" height="751" alt="005" src="https://github.com/user-attachments/assets/1a371a93-f8cb-4648-b8b6-f4c8a2e57e82" />
 
 OR if you wish to combine all the model parts, you can! Click "Combine Parts" on the top bar. It will automatically combine the character/object model parts into a single model.
 
-<img width="1082" height="697" alt="006" src="https://github.com/user-attachments/assets/e11c2e98-fd5d-4d96-8b75-056ba38b9e0a" />
+<img width="1156" height="749" alt="006" src="https://github.com/user-attachments/assets/7a36f9b2-1389-4a98-8afd-a392856da942" />
 
 And look! Luke’s model already has the torso part back! I want to extract this combined model.
 
-<img width="1104" height="709" alt="007" src="https://github.com/user-attachments/assets/4d8b0ae5-b550-41cf-b004-165599131156" />
+<img width="1164" height="750" alt="007" src="https://github.com/user-attachments/assets/f6b8d1a7-baae-408c-997c-c6324a230488" />
 
 I will create my own folder where I want to store the extracted models. I named it "luke" and clicked it, then selected "Select Folder". It will convert the model/combined model you selected into a GLTF file.
 
