@@ -46,7 +46,7 @@ And... there it is! You may notice that Luke's models are separated and that the
 
 <img width="1161" height="751" alt="005" src="https://github.com/user-attachments/assets/1a371a93-f8cb-4648-b8b6-f4c8a2e57e82" />
 
-OR if you wish to combine all the model parts, you can! Click "Combine Parts" on the top bar. It will automatically combine the character/object model parts into a single model.
+OR if you wish to combine all the model parts, you can! Click "Combine Parts" on the bottom bar. It will automatically combine the character/object model parts into a single model.
 
 <img width="1156" height="749" alt="006" src="https://github.com/user-attachments/assets/7a36f9b2-1389-4a98-8afd-a392856da942" />
 
@@ -67,7 +67,8 @@ Now, we have Richter's model and Luke's model is ready to open them up in a blen
 
 <img width="856" height="745" alt="009" src="https://github.com/user-attachments/assets/05363960-60ec-4088-bfd5-792bb555973f" />
 <img width="1167" height="787" alt="010" src="https://github.com/user-attachments/assets/12393801-573d-4560-b5de-f9884477de90" />
- ## Note: the settings from the left side doesn't matter, you don't have to worry about it.
+
+**Note: the settings from the left side doesn't matter, you don't have to worry about it.**
 
 Now you noticed that Richter’s model is smaller. So we need to scale him up. 
 
