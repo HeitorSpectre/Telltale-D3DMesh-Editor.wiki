@@ -93,4 +93,123 @@ If you're going to do a smaller map model, you need to set this.
 
 <img width="253" height="808" alt="m016_ifsmallest" src="https://github.com/user-attachments/assets/e128e1bb-e834-4254-b101-a7484dbc7052" />
 
-Now you have setting
+Now you have setting up, its ready to bake now!
+
+Here's before:
+
+<img width="1125" height="715" alt="m018" src="https://github.com/user-attachments/assets/eda356cb-03e1-4b66-845f-98c9bbd26f80" />
+
+After:
+
+<img width="1064" height="685" alt="m019" src="https://github.com/user-attachments/assets/bf98d76e-5e96-48a3-9d42-b04d32be1e06" />
+
+Looking much better? it also reduces the vertices too, so game can able load up the models! 
+
+Little Problem: If you bake the model, but it give this very low resolution
+
+<img width="770" height="775" alt="m017_ifLowRes" src="https://github.com/user-attachments/assets/ada9f663-433a-402e-a199-17b96ebfd05e" />
+
+try change "Resolution Upscale" up
+
+<img width="240" height="59" alt="m017_ifLowRes_01" src="https://github.com/user-attachments/assets/3dae527d-2038-4229-997e-fb7c332aa0cd" />
+
+Now that's look much better!
+
+<img width="824" height="785" alt="m017_ifLowRes_02" src="https://github.com/user-attachments/assets/d295ca43-ff15-4046-a06c-1dd1bbfbf793" />
+
+Not only it optimized the model, it also bake the texture of model! 
+
+<img width="1505" height="833" alt="m020" src="https://github.com/user-attachments/assets/59820f5e-6bc5-4168-bbb0-3cacdc210758" />
+
+But the thing is I'm not happy with this texture because i need it more margin. So i have to bake different way with added margin (This is optional if you wish to skip this part, but sill kind of important)
+
+<img width="480" height="402" alt="m020_ifnomargin" src="https://github.com/user-attachments/assets/d1198e93-8f38-45fd-a29d-bec094ec91d4" />
+
+In the Shading mode, Create the image texture, i'll be name "windmill_ground_bake_tex" something like that.
+
+<img width="764" height="370" alt="m020_ifnomargin_02" src="https://github.com/user-attachments/assets/db3d301f-1a3e-4998-bbf4-a191505aaace" />
+
+Make sure your render setting is Cycles
+
+<img width="1173" height="751" alt="m020_ifnomargin_03" src="https://github.com/user-attachments/assets/9cbde346-fea4-4e4d-b4a7-f85695c1c2bd" />
+
+Select the image texture you created and set this bake setting before bake button
+
+<img width="1045" height="522" alt="m020_ifnomargin_04" src="https://github.com/user-attachments/assets/48203e96-d879-480f-a203-6870ba792e5f" />
+
+Now Press bake button and it gives result like this! i'm very happy with it.
+
+<img width="436" height="464" alt="m020_ifnomargin_01" src="https://github.com/user-attachments/assets/1954a669-72f3-4a07-8d52-a198925e596b" />
+
+Save it as png somewhere folder. (i saved it in folder where windmill model are stored.)
+
+<img width="600" height="469" alt="m020_ifnomargin_05" src="https://github.com/user-attachments/assets/84f27700-41f2-44c8-84e6-dc4883e1cdb3" />
+
+Now do same thing for upper windmill model (don't do glass and lamps parts, we don't need them).
+
+before export as fbx for unity, I need to create a new second UVs Channels for each models (ground and upper windmills). Why? Because the second UVs channel is for lightmap UVs that we're going to create it.
+
+<img width="1694" height="962" alt="m021" src="https://github.com/user-attachments/assets/e2823d36-97fd-45db-803b-9ec6dfdd2f5b" />
+
+Create the channels like this and leave the name like that.
+
+<img width="316" height="338" alt="m022" src="https://github.com/user-attachments/assets/fd727b37-611c-4d80-a441-4c4e6ceaf0f6" />
+
+Okay now, you can save the models as fbx. (Upper, Ground and Lamps windmill only). And please save the your blender work as .blend just in case if you want back to editing.
+
+<img width="1924" height="1032" alt="m023" src="https://github.com/user-attachments/assets/4620ce6a-c311-46df-b279-0bba54dba41f" />
+
+***
+## Generating a lightmap texture for models --- STILL WRITING IN PROGRESS
+
+ 
+<img width="1915" height="1027" alt="m024" src="https://github.com/user-attachments/assets/a9b10e0e-428d-4242-adbb-5c452ecca5a3" />
+
+<img width="1915" height="1007" alt="m025" src="https://github.com/user-attachments/assets/00bd53ab-a0bd-4a65-a120-acef13c72d92" />
+
+<img width="1925" height="1031" alt="m026" src="https://github.com/user-attachments/assets/2424e31c-d041-4aff-8342-28b40b7a9443" />
+
+<img width="1581" height="813" alt="m027" src="https://github.com/user-attachments/assets/80644aa0-3301-4248-b02c-e5b0d7a4b0c7" />
+
+<img width="567" height="508" alt="m028" src="https://github.com/user-attachments/assets/0c770457-3394-467f-b9d0-1872751e7ee5" />
+
+<img width="606" height="663" alt="m029" src="https://github.com/user-attachments/assets/3224c2c9-7903-47e1-92ba-d7bfb6a03a5f" />
+
+<img width="388" height="567" alt="m030" src="https://github.com/user-attachments/assets/650af179-dcb3-473f-99b7-c63265a13d41" />
+
+<img width="1221" height="1002" alt="m031" src="https://github.com/user-attachments/assets/3992e013-d505-4a94-b43b-e91ef0ce7b26" />
+
+<img width="1912" height="1029" alt="m031_iferror" src="https://github.com/user-attachments/assets/b51bc4eb-a989-4498-b466-2a5ce4075448" />
+
+<img width="1400" height="680" alt="m031_iferror_01" src="https://github.com/user-attachments/assets/d29b6bcf-986d-4dfc-bc9e-26f0654a7f2a" />
+
+<img width="343" height="231" alt="m031_iferror_02" src="https://github.com/user-attachments/assets/17c5b11e-f74e-4375-b242-b8f0bb198ba4" />
+
+<img width="1248" height="748" alt="m032" src="https://github.com/user-attachments/assets/1e35acd0-0caf-4eed-9406-242188ca7b3f" />
+
+<img width="1138" height="709" alt="m033" src="https://github.com/user-attachments/assets/570dabdc-f2a1-49bf-b87f-0488bf360b2e" />
+
+***
+## Testing In-game
+
+<img width="1160" height="750" alt="m034" src="https://github.com/user-attachments/assets/8ab808c7-54f4-471f-926d-7723655bb9f7" />
+
+<img width="943" height="525" alt="m035" src="https://github.com/user-attachments/assets/43be5187-1fe6-4df4-af66-fc7235514680" />
+
+<img width="861" height="490" alt="m036" src="https://github.com/user-attachments/assets/5265054e-3b92-4220-88cd-f5a30b627290" />
+
+<img width="1589" height="545" alt="m037" src="https://github.com/user-attachments/assets/bca52772-8e3a-429b-889d-87dc323b1f5e" />
+
+<img width="1490" height="739" alt="m038" src="https://github.com/user-attachments/assets/27c9d5c1-1125-40c0-9dd1-7da74aeb3749"
+
+<img width="1494" height="744" alt="m039" src="https://github.com/user-attachments/assets/b07702c3-f1c1-44ef-8d09-10fa7f30ec0e" />
+
+<img width="1916" height="1025" alt="m040" src="https://github.com/user-attachments/assets/544394df-919b-4342-8c49-c592795cbcc5" />
+
+<img width="853" height="587" alt="m041" src="https://github.com/user-attachments/assets/83cf14da-6b1c-4175-9a47-fadfacec96c7" />
+
+<img width="1499" height="748" alt="m042" src="https://github.com/user-attachments/assets/24d9d265-6af8-4dbd-938e-2979f5c3817a" />
+
+<img width="654" height="490" alt="m043" src="https://github.com/user-attachments/assets/bd61746d-b57c-4a40-ad29-dc03c82d6689" />
+
+<img width="652" height="789" alt="m044" src="https://github.com/user-attachments/assets/4a7592c9-d7b5-4ae8-93bf-d92455a02b51" />
