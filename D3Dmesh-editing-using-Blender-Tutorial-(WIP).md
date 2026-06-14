@@ -167,7 +167,7 @@ And…. Here's the result!
 ***
 # **Issues & Error Solutions**
 
-If you having issues or error with D3Dmesh editor, Don't worry! I'm here to help you what's the problem with it?
+If you having issues or error with D3Dmesh editor, Don't worry! I'm here to help you what's the problem with it!
 
 ## ISSUE 1: Cannot reslove GLB joints(S) to telltale bones hashes
 
@@ -190,4 +190,32 @@ If your model look like inside out like this, that's because its inverted/flippe
 
 <img width="938" height="869" alt="2ERROR_1" src="https://github.com/user-attachments/assets/9ff18754-88b1-44a3-b4c4-8355b70d667d" />
 
+To do this solution, return to your blender work. Its seem you model looks fine in 3D viewer but there something missing you must turn on always... 
 
+<img width="1618" height="960" alt="2ERROR_2" src="https://github.com/user-attachments/assets/cbd9a05f-0f56-4bf5-8d73-719a8bbf5f27" />
+
+Go to Viewport mode and Tick the "Backface Culling" box.
+
+<img width="1253" height="870" alt="2ERROR_3" src="https://github.com/user-attachments/assets/6f870ab1-bc59-4b84-a911-e3ac6aaad9b7" />
+
+You see how this model is flipped normal just like in-game? It's really important to turn on backface culling in viewport if you're modding the games before export back to gltf.
+
+<img width="647" height="759" alt="2ERROR_4" src="https://github.com/user-attachments/assets/1fafcd4a-b10a-49f0-af12-8e449a61263a" />
+
+Go to Edit Mode (TAB) and Select all models and Press Shift + N to recalculate the normal of models. If some part is still inside out, Tick the "Inside" box
+
+<img width="1092" height="815" alt="2ERROR_5" src="https://github.com/user-attachments/assets/137a3547-b823-49e9-a576-c6446d1e68d1" />
+
+Now your model looking good! but we still not yet.
+
+<img width="759" height="822" alt="2ERROR_6" src="https://github.com/user-attachments/assets/94597386-ca93-4020-81fe-0fcee919b7ae" />
+
+Some of faces are not normal recalculated properly, please select these faces and then do Shift + N again (and Tick the "Inside" box if its still inside out)
+
+<img width="785" height="855" alt="2ERROR_7" src="https://github.com/user-attachments/assets/7106c457-1865-4adc-8af7-66d6a82d882e" />
+
+Now you recalculated normal everything in model, Let's export it back to gltf and do editor normally!
+
+<img width="965" height="839" alt="2ERROR_8" src="https://github.com/user-attachments/assets/06b438ad-eb9e-40d3-9bfe-37d462653654" />
+
+The model is fixed!
