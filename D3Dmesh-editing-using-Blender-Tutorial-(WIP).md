@@ -182,3 +182,12 @@ For example: Uh oh! It look like my model apron part haven't have painted weight
 <img width="833" height="584" alt="ERROR2" src="https://github.com/user-attachments/assets/3caa3051-bba8-4900-bd16-734b79164099" />
 
 Hope this should solve your issue!
+
+***
+## ISSUE 2: The model is inverted/flipped normal 
+
+If your model look like inside out like this, that's because its inverted/flipped normal of your model by mistake.
+
+<img width="938" height="869" alt="2ERROR_1" src="https://github.com/user-attachments/assets/9ff18754-88b1-44a3-b4c4-8355b70d667d" />
+
+
