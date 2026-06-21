@@ -220,3 +220,23 @@ Now you recalculated normal everything in model, Let's export it back to gltf an
 <img width="965" height="839" alt="2ERROR_8" src="https://github.com/user-attachments/assets/06b438ad-eb9e-40d3-9bfe-37d462653654" />
 
 The model is fixed!
+
+***
+## ISSUE 3: Fixing A-pose character model if telltale's original armature is T-pose
+When i was making Medic (From Team Fortress 2) model replaces carlos in TWD S2, but there something i have noticed is that character's model is A-pose
+
+<img width="986" height="888" alt="apose_error1" src="https://github.com/user-attachments/assets/4b07ff15-8226-48a2-ba50-ad8b24fc29e2" />
+
+to do this solution, before parent the armature, repose Carlos's armature as a-pose match as character model, then parent model and Carlos's armature as normally, I'm going to renaming 3 bones (shoulder, arm and elbow) as telltale bones names as testing. (note: look how character's arm is changed after renamed bones, we're going to fix that)
+
+<img width="1372" height="853" alt="apose_error2" src="https://github.com/user-attachments/assets/1557c76b-12f1-4df6-8305-ce28bd652afb" />
+
+After renamed bones, Go to Pose mode, on the tab, go to Pose -> Apply -> Click the "Apply Pose as Rest Pose"
+
+<img width="1003" height="870" alt="apose_error3" src="https://github.com/user-attachments/assets/9108cef1-3e05-4f51-89e6-a9279420ec4a" />
+
+There! Its rested character's model arm to original position! Now you can do same thing to other arm.
+
+<img width="586" height="827" alt="apose_error4" src="https://github.com/user-attachments/assets/e023ee23-d83f-49d8-8809-bb06a8143721" />
+
+<img width="813" height="798" alt="apose_error5" src="https://github.com/user-attachments/assets/bb68e813-7480-4386-9bd6-ff664dfe81b6" />
