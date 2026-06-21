@@ -9,13 +9,10 @@ In this tutorial, you will learn how to create your own character for Telltale G
 
 * [Choosing Your Favorite Telltale Character for Editing](https://github.com/HeitorSpectre/Telltale-D3DMesh-Editor/wiki/D3Dmesh-editing-using-Blender-Tutorial-(WIP)#choose-your-favorite-telltale-character-for-editing)
 
-* Setting Up 
-
-* Weight Painting 
-
-* Testing In-Game 
-
-* Issues & Error Solutions 
+* [Setting Up](https://github.com/HeitorSpectre/Telltale-D3DMesh-Editor/wiki/D3Dmesh-editing-using-Blender-Tutorial-(WIP)#setuping-up)
+* [Weight Painting](https://github.com/HeitorSpectre/Telltale-D3DMesh-Editor/wiki/D3Dmesh-editing-using-Blender-Tutorial-(WIP)#weight-painting)
+* [Testing In-Game](https://github.com/HeitorSpectre/Telltale-D3DMesh-Editor/wiki/D3Dmesh-editing-using-Blender-Tutorial-(WIP)#testing-in-game)
+* [Issues & Error Solutions](https://github.com/HeitorSpectre/Telltale-D3DMesh-Editor/wiki/D3Dmesh-editing-using-Blender-Tutorial-(WIP)#issues--error-solutions)
 ***
 # **Finding Your Desired Character Models on the Internet**
 
